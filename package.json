@@ -1,0 +1,9 @@
+{
+  "name": "xsearch",
+  "version": "1.0.0",
+  "description": "X/Twitter search CLI powered by xAI Grok API",
+  "bin": {
+    "xsearch": "src/index.ts"
+  },
+  "type": "module"
+}
